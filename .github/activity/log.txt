@@ -597,3 +597,4 @@
 2026-11-28 19:41:49 UTC — fix: small adjustments
 2026-11-28 19:41:51 UTC — chore: verify environment
 2026-11-28 19:41:53 UTC — chore: update project notes
+2026-11-28 19:41:55 UTC — chore: review build config
