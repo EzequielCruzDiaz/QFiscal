@@ -616,3 +616,4 @@
 2026-12-03 13:02:33 UTC — chore: sync activity log
 2026-12-03 13:02:35 UTC — chore: update changelog
 2026-12-04 21:46:58 UTC — fix: minor cleanup
+2026-12-04 21:47:00 UTC — fix: cleanup unused vars
