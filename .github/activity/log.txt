@@ -618,3 +618,4 @@
 2026-12-04 21:46:58 UTC — fix: minor cleanup
 2026-12-04 21:47:00 UTC — fix: cleanup unused vars
 2026-12-04 21:47:02 UTC — chore: update changelog
+2026-12-04 21:47:04 UTC — fix: small adjustments
