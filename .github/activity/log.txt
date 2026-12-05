@@ -622,3 +622,4 @@
 2026-12-05 20:02:33 UTC — chore: sync activity log
 2026-12-05 20:02:35 UTC — chore: build verification
 2026-12-05 20:02:37 UTC — chore: update changelog
+2026-12-05 20:02:39 UTC — fix: minor cleanup
