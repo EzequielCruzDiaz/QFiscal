@@ -636,3 +636,4 @@
 2026-12-10 01:13:41 UTC — fix: code style
 2026-12-10 01:13:43 UTC — chore: update changelog
 2026-12-10 01:13:45 UTC — chore: update project notes
+2026-12-10 01:13:47 UTC — chore: review build config
