@@ -647,3 +647,4 @@
 2026-12-13 04:02:04 UTC — fix: lint pass
 2026-12-13 04:02:07 UTC — chore: build verification
 2026-12-13 04:02:09 UTC — chore: update project notes
+2026-12-13 04:02:11 UTC — fix: minor cleanup
