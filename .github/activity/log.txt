@@ -659,3 +659,4 @@
 2026-12-16 07:14:59 UTC — fix: minor cleanup
 2026-12-16 20:07:00 UTC — chore: build verification
 2026-12-16 20:07:02 UTC — fix: cleanup unused vars
+2026-12-16 20:07:04 UTC — chore: review build config
